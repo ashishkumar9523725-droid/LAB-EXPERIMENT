@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Profile Cards</title>
+
+    <style>
+
+        body {
+            font-family: Arial;
+            background-color: lightgray;
+            margin: 0;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-evenly;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 30px;
+        }
+
+        .card {
+            background-color: white;
+            width: 250px;
+            padding: 20px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        .card img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+        }
+
+        button {
+            background-color: blue;
+            color: white;
+            padding: 10px;
+            border: none;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                flex-direction: column;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>Student Profile Cards</h1>
+
+    <div class="container">
+
+        <div class="card">
+            <img src="student1.jpg" alt="Student 1">
+
+            <h2>Rahul</h2>
+
+            <p>Course: CSE</p>
+            <p>Semester: 1st</p>
+
+            <button>View Profile</button>
+        </div>
+
+        <div class="card">
+            <img src="student2.jpg" alt="Student 2">
+
+            <h2>Aman</h2>
+
+            <p>Course: CSE AIML</p>
+            <p>Semester: 1st</p>
+
+            <button>View Profile</button>
+        </div>
+
+        <div class="card">
+            <img src="student4.jpg" alt="Student 3">
+
+            <h2>Rohit</h2>
+
+            <p>Course: IT</p>
+            <p>Semester: 1st</p>
+
+            <button>View Profile</button>
+        </div>
+
+    </div>
+
+</body>
+</html>
